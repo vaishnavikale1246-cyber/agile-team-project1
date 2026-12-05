@@ -17,7 +17,7 @@ Web Application
 | 02 | yoga | Frontend Developer |
 | 03 | manali| Backend Developer |
 | 04 | trupti | Tester |
-| 05 | pranali | Documentation |
+| 05 | pranali | Documentation |  
 
 ## Team Objective
 To work together and develop a Student Management System using Agile methodology.
